@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="Galería de carteles">
+    <title>Galería de carteles · Ponencia360</title>
+
+    <style>
+
+        /*Marco el tamaño porque la imagen es inmensa si no pongo nada. Esto lo he buscado en internet porque no veia como solucionarlo*/
+
+        figure {
+            max-width: 768px;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+
+    <!-- JSON-LD describe la galería para que los buscadores entiendan su contenido.
+     He necesitado consultar este apartado porque todavía me resulta complicado. -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ImageGallery",
+        "name": "Galería de carteles de congresos",
+        "description": "Galería de carteles de congresos relacionados con la educación y la innovación.",
+        "author": {
+            "@type": "Person",
+            "name": "Silvia Edo"
+        },
+        "datePublished": "2026-11-22",
+        "mainEntity": {
+            "@type": "ItemList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "item": {
+                        "@type": "ImageObject",
+                        "name": "Cartel del WERA World Congress 2027",
+                        "contentUrl": "../assets/images/wera-2027-1920w.jpg"
+                    }
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "item": {
+                        "@type": "ImageObject",
+                        "name": "Cartel de ieTIC 2027",
+                        "contentUrl": "../assets/images/ietic-2027-1920w.jpg"
+                    }
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "item": {
+                        "@type": "ImageObject",
+                        "name": "Cartel del IV Congreso Internacional de la RIEEB 2027",
+                        "contentUrl": "../assets/images/rieeb-2027-1920w.jpg"
+                    }
+                }
+            ]
+        }
+    }
+    </script>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Galería de carteles</h1>
+        <p>Carteles de congresos relacionados con la educación y la innovación.</p>
+    </header>
+
+    <main id="contenido">
+
+    <!--Para que se cree la imagen según los pixeles hay que añadirla en los tres formatos que he seleccionado-->
+        <figure>
+            <picture>
+                <source
+                    media="(min-width: 1200px)"
+                    srcset="../assets/images/wera-2027-1920w.jpg">
+
+                <source
+                    media="(min-width: 768px)"
+                    srcset="../assets/images/wera-2027-768w.jpg">
+
+                <img
+                    src="../assets/images/wera-2027-480w.jpg"
+                    alt="Cartel del WERA World Congress 2027 celebrado en Bilbao">
+            </picture>
+
+            <figcaption>
+                Cartel del WERA World Congress 2027.
+                Fuente: organización oficial del congreso.
+            </figcaption>
+        </figure>
+
+        <figure>
+            <picture>
+                <source
+                    media="(min-width: 1200px)"
+                    srcset="../assets/images/ietic-2027-1920w.jpg">
+
+                <source
+                    media="(min-width: 768px)"
+                    srcset="../assets/images/ietic-2027-768w.jpg">
+
+                <img
+                    src="../assets/images/ietic-2027-480w.jpg"
+                    alt="Cartel de ieTIC 2027, conferencia sobre innovación educativa con tecnologías">
+            </picture>
+
+            <figcaption>
+                Cartel de ieTIC 2027.
+                Fuente: organización oficial del congreso.
+            </figcaption>
+        </figure>
+
+        <figure>
+            <picture>
+                <source
+                    media="(min-width: 1200px)"
+                    srcset="../assets/images/rieeb-2027-1920w.jpg">
+
+                <source
+                    media="(min-width: 768px)"
+                    srcset="../assets/images/rieeb-2027-768w.jpg">
+
+                <img
+                    src="../assets/images/rieeb-2027-480w.jpg"
+                    alt="Cartel del IV Congreso Internacional de Educación Emocional y Bienestar RIEEB 2027">
+            </picture>
+
+            <figcaption>
+                Cartel del IV Congreso Internacional de la RIEEB 2027.
+                Fuente: organización oficial del congreso.
+            </figcaption>
+        </figure>
+
+    </main>
+
+    <footer>
+        <p>Ponencia360 · Silvia Edo.</p>
+    </footer>
+
+</body>
+
+</html>
