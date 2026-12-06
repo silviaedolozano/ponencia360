@@ -10,5 +10,9 @@ Enlace a youtube: https://youtu.be/AaGhcCZCJMQ
 
 Enlace a youtube: https://youtu.be/RArrCWydzNQ 
 
+## Explicación de la práctica 6. Inicio con GitHub
+
+Enlace a youtube: 
+
 
 

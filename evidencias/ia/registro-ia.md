@@ -13,8 +13,8 @@ Registro de momentos en los que he necesitado utilizar IA, en este caso CHATGPT 
 
 
 
-| Fecha | Herramienta | Prompt (resumen)  | Qué aprendí | Cómo lo verifiqué | Qué modifiqué yo                                                        |
-|22/10/2026 |  Gemini     | Explicación del HTML semántico    |   Para qué sirven nav, main y footer        | Comparando con el manual                  |  Nada, hice captura de pantalla para clase                              |
+| Fecha | Herramienta | Prompt (resumen)| Qué aprendí| Cómo lo verifiqué| Qué modifiqué yo                                                        |
+|22/10/2026|Gemini | Explicación del HTML semántico|   Para qué sirven nav, main y footer| Comparando con el manual |  Nada, hice captura de pantalla para clase                              |
 |23/10/2026 |  Gemini     | Explicación del HTML semántico    |   diferencia contenedores y etiquetas       | Corrección de gemini                      |  Pantallazo y reflexión                                                 |
 |17/11/2026 |  Chatgpt    | Búsqueda de convocatorias reales  | localizar y comparar datos de congresos     | En las páginas oficiales                  | Adapté la información a la tabla                                        |
 |17/11/2026 |  Chatgpt    | Detección de un error en mi HTML  | Tenía una etiqueta sin cerrar               | Añadí </table> y comprobé el resultado    | Corregí el cierre de la tabla                                           |
