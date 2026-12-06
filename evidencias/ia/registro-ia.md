@@ -11,7 +11,9 @@ Registro de momentos en los que he necesitado utilizar IA, en este caso CHATGPT 
 
 # Registro de uso de inteligencia artificial 
 
-| Fecha     | Herramienta | Prompt (resumen)                  | Qué aprendí                                 | Cómo lo verifiqué                         | Qué modifiqué yo                                                        |
+
+
+| Fecha | Herramienta | Prompt (resumen)  | Qué aprendí | Cómo lo verifiqué | Qué modifiqué yo                                                        |
 |22/10/2026 |  Gemini     | Explicación del HTML semántico    |   Para qué sirven nav, main y footer        | Comparando con el manual                  |  Nada, hice captura de pantalla para clase                              |
 |23/10/2026 |  Gemini     | Explicación del HTML semántico    |   diferencia contenedores y etiquetas       | Corrección de gemini                      |  Pantallazo y reflexión                                                 |
 |17/11/2026 |  Chatgpt    | Búsqueda de convocatorias reales  | localizar y comparar datos de congresos     | En las páginas oficiales                  | Adapté la información a la tabla                                        |
@@ -20,5 +22,6 @@ Registro de momentos en los que he necesitado utilizar IA, en este caso CHATGPT 
 |22/11/2026 | ChatGPT     | Revisión de errores en HTML       | Diferencia entre comentarios CSS y HTML     | Abrí el navegador y vi que no los mostraba| Corregí los comentarios y el tamaño  de las imágenes                    |
 |22/11/2026 | ChatGPT     | Comprensión del aria-describedby  | Para que sirve y como funciona              | Funcionaron bien las pruebas              | En este caso lo use a titulo informativo para entender lo que pongo     |
 
+| 06/12/2026 | ChatGPT | Revisión de la estructura y las rutas antes de publicar | La importancia de usar nombres sencillos, rutas relativas y tener en cuenta las limitaciones de GitHub Pages | Abrí todas las páginas y comprobé sus enlaces e imágenes | Reorganicé archivos y corregí algunas rutas|
 
 
