@@ -62,3 +62,10 @@ Esta adaptación permite reutilizar la idea de un catálogo con fichas relaciona
 
 Los enlaces a las grabaciones se encuentran en `Evidencias/Videos/enlaces_videos.md`.
 
+## Publicación
+
+Repositorio de GitHub: https://github.com/silviaedolozano/ponencia360
+Sitio web publicado con GitHub: https://silviaedolozano.github.io/ponencia360/
+
+
+
